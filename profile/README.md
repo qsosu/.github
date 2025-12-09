@@ -1,12 +1,39 @@
-## Hi there 👋
+# QSO.SU  
 
-<!--
+**QSO.SU — электронный журнал для радиолюбителей**  
 
-**Here are some ideas to get you started:**
+Сайт: https://qso.su  
+Поддержка / связь: support@qso.su  
+Сообщества: Telegram — @qsosu_channel, @qsosu · VK — vk.com/qsosu_channel
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## 📁 Репозитории  
+
+- **logger** — прототип аппаратного журнала, может передавать данные на QSO.SU и выступать агентом для взаимодействия с софтом цифровых видов связи. Написан на C++.
+- **logo-sets** — набор логотипов проекта в форматах ICO и SVG.
+- **.github** — конфигурации CI / шаблоны / документация — вспомогательные для организации.
+
+---
+
+## 🚀 Как начать / использовать  
+
+1. Перейдите на сайт [qso.su](https://qso.su) и зарегистрируйтесь.  
+2. Для автоматического логирования используйте репозиторий **logger**: соберите агент под вашу платформу и настройте подключение к QSO.SU.
+3. Вы можете импортировать/экспортировать логи (ADIF или другие форматы), выбирать кодировку (например, Windows-1251 → UTF-8) при загрузке/выгрузке, чтобы корректно обрабатывать имена и данные.
+4. Следите за обновлениями — проект развивается: планируются клубы, дипломы, SWL-раздел, внутренние споты, расширенная статистика.
+
+---
+
+## 🤝 Как внести вклад  
+
+Если вы хотите помочь развитию QSO.SU — вы можете:
+
+- предложить улучшения, баг-фиксы, новые функции — через GitHub Issues / Pull Requests;  
+- локализовать интерфейс, помочь с тестированием импорта/экспорта;  
+- разработать приложения / агенты для других платформ;  
+- помочь с документацией и примерами использования.  
+
+---
+
+## 📝 Лицензия  
+
+По умолчанию — см. лицензии в отдельных репозиториях (например, `logger`).  
